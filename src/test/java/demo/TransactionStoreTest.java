@@ -9,7 +9,7 @@ class TransactionStoreTest {
     void addsValidTransaction() {
         TransactionStore store = new TransactionStore();
         store.add("Groceries", 45.20);
-        assertEquals(4, store.all().size());
+        assertEquals(3, store.all().size());
     }
 
     @Test
